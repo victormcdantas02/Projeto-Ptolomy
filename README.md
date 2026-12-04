@@ -83,6 +83,19 @@ As fontes apresentadas como consultadas são os artigos e registros que a busca 
 
 A tabela SQLite recebe as colunas de conclusão e fontes consultadas automaticamente, preservando as análises existentes.
 
+## Demonstração do CRUD (SR2)
+
+[Assistir ou baixar a demonstração em MP4](docs/PtolomyAI-CRUD-SR2.mp4)
+
+O histórico de análises já oferece as quatro operações do CRUD. O vídeo, de cerca de 20 segundos, registra o teste local no Chromium com FastAPI e SQLite, usando dados fictícios e sem chave da Anthropic, no [commit `ca54751`](https://github.com/victormcdantas02/Projeto-Ptolomy/commit/ca54751a8a7788412e592fe3c367d4cc554df039).
+
+1. **Criar:** fazer uma checagem e salvar a análise no histórico.
+2. **Consultar:** encontrar o registro no histórico e abrir o detalhe.
+3. **Atualizar:** editar o status e a observação e recarregar para confirmar que ambos persistiram.
+4. **Excluir:** confirmar a exclusão e recarregar o histórico. O registro não reaparece e a API retorna `404` ao consultá-lo.
+
+A suíte da versão testada passou com **13 testes**, incluindo os 5 testes da API de análises.
+
 ## Testes
 
 Instale as dependências Python da seção de instalação e execute:
